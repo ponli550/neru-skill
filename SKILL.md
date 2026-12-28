@@ -8,6 +8,7 @@ description: >-
   view and reassemble it, switch Safari tabs, type/paste into a field, or read a page in the
   user's real logged-in browser. Triggers: "click X in the app", "read the messages/screen",
   "drive Safari/WhatsApp", "automate this desktop app", "draw/sketch this with neru", "3D mesh with neru",
+  "design a banner/poster with neru", "3D banner", "draw in Inkscape", "put this in my Canva",
   "test my local web app like a user", "type code in nvim while I watch", "narrate the code", "it's GUI-only / no API". NOT for
   anything with a URL or endpoint — fetch that instead; neru is the last resort for pixels.
 ---
@@ -41,6 +42,7 @@ Read the matching guide before starting. This file covers driving apps. The guid
 | Draw, sketch, animate, make a game | `references/drawing.md` | `pen.py`, in `~/Projects/Hobby/neru-aerial/art/` |
 | Anything meant to look good, or "directed prompt" | `references/directed-prompt.md` first | |
 | 3D model or mesh, or finer lines | `references/mesh.md` | `pen.py`, `whale_mesh.py` |
+| Banner or poster, print file, Inkscape, Blender render, Canva | `references/design.md` | `print_draw.py`, `scene3d_valorant.py`, in `~/Projects/Hobby/neru-canva/` |
 | Test a local web app like a visitor | `references/testing.md` | `webuser.py` |
 | Type code in nvim to watch or hear | `references/typing.md` | `type_nvim.py` (tmux and `say`, not neru) |
 
