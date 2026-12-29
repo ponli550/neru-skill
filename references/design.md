@@ -16,8 +16,31 @@ ask → directed prompt → preview → neru draws outlines → Blender adds dep
 
 ## Ask first
 
-Style or theme, real size, where it will hang, and vector logos. Look through the user's existing pages for these
+Style or theme, real size, how it will be used (hung, held for photos, worn), what it should say, and vector logos. Look through the user's existing pages for these
 before asking. The KISS brand kit already said "Valorant Theme" and every banner had logos; missing both cost two redos.
+
+## Work in rounds
+
+Three rough ideas, then the user picks one, then three versions of it, then the print file. In the KISS project 19
+finished shirts were drawn before the team commented. They rejected 3 and set rules that changed all the others.
+
+- Agree logo and headline size before drawing. The team wanted both much smaller and centred.
+- One main picture per side, plus small details. Very plain and very busy designs both came back.
+- Use real places and real marks, such as a true map, a skyline or the client's crest, over generic lines.
+- Get the real logo file first. Designs made with stand-in lettering had to be redone.
+- Number the options and keep the numbers between rounds, so people can vote "B1 + 8".
+- In the next round show the feedback, the change and a small "before" picture on the same page.
+- Put fixed rules in code, so a wrong colour, an oversized logo or art in a keep-clear area stops the build.
+- Ask what else a shape could be. A ring looked like a gun sight and a star like a throwing star.
+
+## Held banners and shirts
+
+- Held banner: landscape, with nothing important in the outer 22 cm at each end, where the hands go. Suggest pole
+  pockets, or the middle sags. Preview it with a group standing behind, because people can cover the logos.
+- Shirt: show front, back and both sleeves on a real 3D shirt template, and credit its author if the licence asks.
+  The mock-up is for choosing. The supplier needs the flat art, and has their own pattern and size chart.
+- Not tested yet: nothing from this project has been printed. Fabric colours, thin lines and the crystal plaque shape
+  need a supplier's sample first.
 
 ## Pick the route
 
@@ -34,7 +57,7 @@ only traces shapes that code has already planned. Choose before drawing, and tel
 - Cost of drawing with neru: 44 shapes took 70 s, were up to 1.9 mm off at 3 m wide, and tied up the mouse. SVG written
   by code is exact and leaves the mouse free.
 - This suits bold, geometric, low-poly styles. Realistic people and characters are untested, so say so before promising them.
-- All of this comes from one banner. Update this section when another job shows something different.
+- The drawing cost comes from one banner. The later banners, shirts and plaques in that project used code and Blender only.
 
 ## Who does what
 
