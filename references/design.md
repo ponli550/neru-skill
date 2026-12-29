@@ -19,6 +19,23 @@ ask → directed prompt → preview → neru draws outlines → Blender adds dep
 Style or theme, real size, where it will hang, and vector logos. Look through the user's existing pages for these
 before asking. The KISS brand kit already said "Valorant Theme" and every banner had logos; missing both cost two redos.
 
+## Pick the route
+
+neru is the optional part of this pipeline. Blender gives most of the look and Inkscape gives clean vectors, while neru
+only traces shapes that code has already planned. Choose before drawing, and tell the user which route you picked.
+
+| The user wants | Route |
+|---|---|
+| The best print, fastest | Code writes the SVG, Blender renders, Inkscape only exports. Skip neru |
+| To watch or film it being drawn, or asked for neru to draw | neru draws in Inkscape, then Blender |
+| The result in Canva | Either route, then neru pastes it in at the end |
+| To adjust the 3D by hand | They need the Blender app, and the script must save a `.blend` file (it does not yet) |
+
+- Cost of drawing with neru: 44 shapes took 70 s, were up to 1.9 mm off at 3 m wide, and tied up the mouse. SVG written
+  by code is exact and leaves the mouse free.
+- This suits bold, geometric, low-poly styles. Realistic people and characters are untested, so say so before promising them.
+- All of this comes from one banner. Update this section when another job shows something different.
+
 ## Who does what
 
 neru draws outlines and works the apps. Code plans, styles and composes. Blender makes depth, light and shadow.
