@@ -32,6 +32,31 @@ Reasons this matters, proven repeatedly:
 - neru earns its keep ONLY for: a native app with no API, a `<canvas>`, or the user's real
   logged-in browser session where you must act as that session.
 
+## MCP tools vs the CLI (how to issue commands)
+
+If `mcp__neru__*` tools are present in this session, **prefer them over the `neru …` Bash
+examples below** — same engine (the daemon), but structured args, no shell-quoting of shifted
+keys, and a server-side focus guard. The examples in this file translate 1:1:
+
+| This file's CLI | MCP tool |
+|---|---|
+| `neru query app` | `mcp__neru__query_app` |
+| `neru query hints --json` | `mcp__neru__query_hints` ({strategy, raw}) |
+| `move_mouse`+`left_click` at x,y | `mcp__neru__click_xy` ({x, y, require_app}) |
+| `neru action feed …` | `mcp__neru__feed` ({keys, require_app}) |
+| `neru run …` | `mcp__neru__run` ({actions[], require_app}) |
+| `focus.sh "App"` | `mcp__neru__focus_app` ({app}) |
+| `screencapture` | `mcp__neru__screenshot` ({path}) |
+| `neru idle` | `mcp__neru__idle` |
+| `crawl.sh` + `stitch.py` | `mcp__neru__crawl_read` ({app, frames, scroll_steps, min_x}) |
+| `type_nvim.py` (list / type) | `mcp__neru__nvim_panes` / `mcp__neru__nvim_type` |
+
+Pass `require_app` on `click_xy`/`feed`/`run` so the tool verifies focus and aborts rather than
+firing keys into the wrong window. **This changes only HOW you issue a step, never the judgment
+in this file** — endpoint-first, Retina ÷2, OCR garbles code, crawl a static view, park the cursor
+in-window. The tools carry none of that; you still read it here. If the tools are absent, use the
+CLI examples as written. Source/registration: `~/Projects/Hobby/neru-mcp/`.
+
 ## Pick the guide
 
 Read the matching guide before starting. This file covers driving apps. The guides hold everything else.
