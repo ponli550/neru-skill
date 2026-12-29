@@ -55,7 +55,7 @@ Pass `require_app` on `click_xy`/`feed`/`run` so the tool verifies focus and abo
 firing keys into the wrong window. **This changes only HOW you issue a step, never the judgment
 in this file** — endpoint-first, Retina ÷2, OCR garbles code, crawl a static view, park the cursor
 in-window. The tools carry none of that; you still read it here. If the tools are absent, use the
-CLI examples as written. Source/registration: `~/Projects/Hobby/neru-mcp/`.
+CLI examples as written. Source + registration: `mcp/` in this skill repo (`~/.claude/skills/neru/mcp/`).
 
 ## Pick the guide
 
